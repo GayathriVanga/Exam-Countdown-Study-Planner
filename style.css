@@ -1,0 +1,95 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f9faff;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  height: 100vh;
+}
+
+.left-panel, .right-panel {
+  flex: 1;
+  min-width: 350px;
+  padding: 20px;
+  overflow-y: auto;
+}
+
+.left-panel {
+  background-color: #e0f7fa; /* Light Skyblue */
+  border-right: 2px solid #ccc;
+}
+
+.right-panel {
+  background-color: #ffe6f0; /* Light Pink */
+}
+
+h1, h2 {
+  text-align: center;
+  color: #444;
+}
+
+label {
+  font-weight: bold;
+  display: block;
+  margin-top: 10px;
+}
+
+input[type="text"], input[type="date"], input[type="number"] {
+  width: 100%;
+  padding: 8px;
+  margin-top: 3px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.time-inputs {
+  display: flex;
+  gap: 5px;
+}
+
+.btn {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  border: none;
+  border-radius: 4px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.btn.add {
+  background-color: #4caf50;
+  color: white;
+}
+
+.btn.show {
+  background-color: #03a9f4;
+  color: white;
+}
+
+.plan-card {
+  background: white;
+  padding: 10px;
+  border-radius: 5px;
+  margin-top: 10px;
+  box-shadow: 0 0 5px rgba(0,0,0,0.1);
+}
+
+.delete-btn {
+  background: red;
+  color: white;
+  border: none;
+  padding: 5px;
+  margin-top: 5px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.icon {
+  margin-right: 5px;
+  color: #444;
+}

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Exam Countdown & Study Planner</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/mermaid/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: false });</script>    <!--mermaid-It helps you create diagrams and flowcharts from text-->
+</head>
+<body>
+
+<div class="container">
+    <!-- Left Panel -->
+    <div class="left-panel">
+        <h1>📅 Exam Countdown & Study Planner</h1>
+
+        <label>Exam Name:</label>
+        <input type="text" id="examName">
+
+        <label>Exam Date:</label>
+        <input type="date" id="examDate">
+
+        <label>Study Topics (comma separated):</label>
+        <input type="text" id="topics">
+
+        <label>Sub-topics (comma separated):</label>
+        <input type="text" id="subtopics">
+
+        <label>Study Time Per Topic:</label>
+        <div class="time-inputs">
+            <input type="number" id="timeTopic" placeholder="Hours" min="0">
+            <input type="number" id="timeTopicMin" placeholder="Minutes" min="0" max="59">
+        </div>
+
+        <label>Study Time Per Sub-topic:</label>
+        <div class="time-inputs">
+            <input type="number" id="timeSubtopic" placeholder="Hours" min="0">
+            <input type="number" id="timeSubtopicMin" placeholder="Minutes" min="0" max="59">
+        </div>
+
+        <button class="btn add" onclick="addExam()">Add Exam</button>
+        <button class="btn show" onclick="showPreviousPlans()">Show Previous Plans</button>
+
+        <div id="previousPlans" style="display:none;"></div>
+    </div>
+
+    <!-- Right Panel -->
+    <div class="right-panel">
+        <h2>📌 Study Plan Flowchart</h2>
+        <div id="output"></div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
